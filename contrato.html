@@ -215,13 +215,13 @@
         <div class="info-block">
             <ul>
                 <li><strong>Tipo de Evento:</strong> Boda &mdash; Ceremonia Religiosa y Recepci&oacute;n</li>
-                <li><strong>Fecha:</strong> S&aacute;bado 27 de Junio de 2026</li>
+                <li><strong>Fecha:</strong> S&aacute;bado <span data-sb="fecha">27 de Junio de 2026</span></li>
                 <li><strong>Ceremonia Religiosa:</strong> 4:00 PM &mdash; Parroquia San Juan Bautista de la Salle, Le&oacute;n, Gto.</li>
                 <li><strong>Recepci&oacute;n:</strong> 6:00 PM &mdash; Quinta Palomares, Le&oacute;n, Gto.</li>
             </ul>
         </div>
 
-        <h2>DESCRIPCI&Oacute;N DEL SERVICIO CONTRATADO</h2>
+        <h2 data-sb="paquete-h">DESCRIPCI&Oacute;N DEL SERVICIO CONTRATADO</h2>
 
         <h3 style="color: #8e44ad; margin: 15px 0;">PAQUETE DE FOTOGRAF&Iacute;A Y VIDEO + INVITACI&Oacute;N WEB</h3>
 
@@ -247,37 +247,37 @@
             </ul>
         </div>
 
-        <h2>DESGLOSE DE COSTOS</h2>
+        <h2 data-sb="pagos-h">DESGLOSE DE COSTOS</h2>
 
-        <div class="info-block">
+        <div data-sb="pagos" class="info-block">
             <ul>
                 <li><strong>Paquete de Fotograf&iacute;a y Video + Invitaci&oacute;n Web:</strong> Por definir</li>
             </ul>
         </div>
 
-        <div class="precio" style="background: #d5f4e6;">
+        <div data-sb="ocultar" class="precio" style="background: #d5f4e6;">
             <p><strong>COSTO TOTAL: Por definir</strong></p>
         </div>
 
         <div class="info-block">
-            <strong>Estado de Pagos:</strong>
-            <ul>
+            <strong data-sb="ocultar">Estado de Pagos:</strong>
+            <ul data-sb="ocultar">
                 <li><strong>Anticipo para apartado:</strong> &#x23F3; PENDIENTE</li>
                 <li><strong>Saldo pendiente:</strong> &#x23F3; PENDIENTE</li>
                 <li><strong>Fecha l&iacute;mite de pago:</strong> 19 de junio de 2026 (8 d&iacute;as antes del evento)</li>
             </ul>
         </div>
 
-        <h2>COMPROMISOS DE FORO 7 PRODUCCIONES</h2>
-        <ol>
+        <h2 data-sb="cond-h">COMPROMISOS DE FORO 7 PRODUCCIONES</h2>
+        <ol data-sb="cond">
             <li>Presentarse puntualmente en los lugares y horarios acordados con el equipo profesional necesario para la cobertura del evento</li>
             <li>Entregar el material fotogr&aacute;fico y de video en un plazo no mayor a 60 d&iacute;as h&aacute;biles posteriores al evento</li>
             <li>Garantizar la calidad profesional de todos los productos y servicios incluidos en el paquete contratado</li>
             <li>Resguardar el material digital del evento por un periodo de 6 meses a partir de la fecha de entrega</li>
         </ol>
 
-        <h2>COMPROMISOS DEL CLIENTE</h2>
-        <ol>
+        <h2 data-sb="ocultar">COMPROMISOS DEL CLIENTE</h2>
+        <ol data-sb="ocultar">
             <li>Liquidar el saldo restante 8 d&iacute;as antes del evento (19 de junio de 2026) seg&uacute;n lo establecido en la cl&aacute;usula de forma de pago</li>
             <li>Informar con al menos 15 d&iacute;as de anticipaci&oacute;n cualquier cambio en la fecha, hora o lugar del evento</li>
             <li>En caso de cancelaci&oacute;n, el monto del apartado no ser&aacute; reembolsable. Si la cancelaci&oacute;n se realiza con menos de 7 d&iacute;as de anticipaci&oacute;n, se cobrar&aacute; el 50% del costo total</li>
@@ -305,8 +305,8 @@
         </div>
 
         <div class="comprobante">
-            <h3>COMPROBANTE DE ANTICIPO</h3>
-            <p style="color: #34495e;">Recib&iacute; la cantidad de <strong>$_____</strong> como anticipo para el apartado de los servicios de fotograf&iacute;a y video para el evento del 27 de junio de 2026.</p>
+            <h3 data-sb="ocultar">COMPROBANTE DE ANTICIPO</h3>
+            <p data-sb="ocultar" style="color: #34495e;">Recib&iacute; la cantidad de <strong>$_____</strong> como anticipo para el apartado de los servicios de fotograf&iacute;a y video para el evento del <span data-sb="fecha">27 de junio de 2026</span>.</p>
 
             <img src="firma-arturo.png" alt="Firma Arturo Cruz" class="firma-imagen" style="margin-top: 30px;">
             <p style="text-align: center; color: #34495e;">Foro 7 Producciones</p>
@@ -315,8 +315,8 @@
         </div>
 
         <div class="comprobante" style="margin-top: 30px;">
-            <h3>COMPROBANTE DE LIQUIDACI&Oacute;N</h3>
-            <p style="color: #34495e;">Recib&iacute; la cantidad de <strong>$_____</strong> como liquidaci&oacute;n final del saldo por los servicios de fotograf&iacute;a y video para la boda del 27 de junio de 2026.</p>
+            <h3 data-sb="ocultar">COMPROBANTE DE LIQUIDACI&Oacute;N</h3>
+            <p data-sb="ocultar" style="color: #34495e;">Recib&iacute; la cantidad de <strong>$_____</strong> como liquidaci&oacute;n final del saldo por los servicios de fotograf&iacute;a y video para la boda del <span data-sb="fecha">27 de junio de 2026</span>.</p>
 
             <img src="firma-arturo.png" alt="Firma Arturo Cruz" class="firma-imagen" style="margin-top: 30px;">
             <p style="text-align: center; color: #34495e;">Foro 7 Producciones</p>
@@ -326,7 +326,64 @@
     </div>
     <script src="js/visitas.js?v=1"></script>
 
-<div style="position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);padding:8px 16px;display:flex;gap:10px;justify-content:center;border-bottom:1px solid #eee;print:none;"><a href="index.html" style="color:#555;text-decoration:none;font-size:.9rem;">&larr; Invitaci&oacute;n</a><a href="invitados.html" style="background:#00b894;color:#fff;padding:6px 16px;border-radius:20px;text-decoration:none;font-size:.9rem;font-weight:700;">Invitados RSVP</a></div><style>@media print{[style*="position:fixed"]{display:none!important}}</style>
+<div data-sb="paquete" style="position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);padding:8px 16px;display:flex;gap:10px;justify-content:center;border-bottom:1px solid #eee;print:none;"><a href="index.html" style="color:#555;text-decoration:none;font-size:.9rem;">&larr; Invitaci&oacute;n</a><a href="invitados.html" style="background:#00b894;color:#fff;padding:6px 16px;border-radius:20px;text-decoration:none;font-size:.9rem;font-weight:700;">Invitados RSVP</a></div><style>@media print{[style*="position:fixed"]{display:none!important}}</style>
 <script src="js/foro7-footer.js?v=1"></script>
+    <script>
+    // Contrato en línea: paquete, entregables, pagos, condiciones y fecha salen de Supabase
+    // (eventos + eventos_config.contrato + rpc pagos_de_evento). Lo escrito en el HTML queda solo como respaldo si la consulta falla.
+    (async function () {
+        const SLUG = 'boda-juan-pablo-maria-jose';
+        const SB = 'https://nzpujmlienzfetqcgsxz.supabase.co/rest/v1';
+        const K = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im56cHVqbWxpZW56ZmV0cWNnc3h6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ2ODYzMzYsImV4cCI6MjA5MDI2MjMzNn0.xl3lsb-KYj5tVLKTnzpbsdEGoV9ySnswH4eyRuyEH1s';
+        const H = { apikey: K, Authorization: 'Bearer ' + K };
+        try {
+            const ev = (await (await fetch(`${SB}/eventos?slug=eq.${SLUG}&select=id,fecha_evento&limit=1`, { headers: H })).json())[0];
+            if (!ev) return;
+            const cfg = await (await fetch(`${SB}/eventos_config?evento_id=eq.${ev.id}&select=seccion,datos`, { headers: H })).json();
+            const d = {}; cfg.forEach(r => d[r.seccion] = r.datos || {});
+            const ct = d.contrato; if (!ct || !ct.entregables) return;
+            const pagos = await (await fetch(`${SB}/rpc/pagos_de_evento`, { method: 'POST', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_slug: SLUG }) })).json();
+            if (!Array.isArray(pagos)) return;
+            const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+            const md = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            const money = n => (n < 0 ? '&minus;' : '') + '$' + Math.abs(Number(n)).toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const largo = f => { const t = new Date(f + 'T12:00:00').toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }); return t.charAt(0).toUpperCase() + t.slice(1); };
+            const q = s => document.querySelectorAll(`[data-sb="${s}"]`);
+            const total = (ct.conceptos || []).reduce((s, c) => s + (Number(c.monto) || 0), 0);
+            const pagado = pagos.reduce((s, p) => s + Number(p.monto), 0), saldo = total - pagado;
+            const fLiq = new Date(ev.fecha_evento + 'T12:00:00'); fLiq.setDate(fLiq.getDate() - (ct.dias_liquidar || 0));
+            const fLiqTxt = largo(fLiq.toISOString().slice(0, 10)).replace(',', '').toLowerCase();
+            const ses = d.sesion && d.sesion.fecha && d.sesion.fecha !== 'N/A' ? 'el ' + largo(d.sesion.fecha).toLowerCase() : 'en fecha por definir';
+            const vars = { dias_liquidar: ct.dias_liquidar, fecha_liquidacion: fLiqTxt, sesion_fecha: ses };
+            const td = 'padding:8px 10px;border-bottom:1px solid #e5e5e5;', tdr = td + 'text-align:right;white-space:nowrap;';
+            const box = 'margin-top:12px;background:#fff8e1;border-left:4px solid #f9a825;padding:10px 15px;border-radius:6px;font-size:0.92em;';
+            const paqTit = `<div style="font-weight:700;font-size:1.1em;margin:6px 0 8px;">${esc((ct.paquete_nombre || '').toUpperCase())}${total ? ' &mdash; ' + money(total).replace('.00', '') : ''}</div>`;
+            const paquete = paqTit + (ct.cobertura ? `<p style="margin:0 0 8px;"><strong>Cobertura:</strong> ${esc(ct.cobertura)}</p>` : '') +
+                `<ul style="margin:0 0 0 1.2em;padding:0;line-height:1.6;">${ct.entregables.map(e => `<li>${esc(e)}</li>`).join('')}</ul>` +
+                (ct.nota_acuerdo ? `<div style="${box}">${md(ct.nota_acuerdo)}</div>` : '');
+            const tabla = `<table style="width:100%;border-collapse:collapse;margin:8px 0;"><thead><tr><th style="${td}text-align:left;">Concepto</th><th style="${tdr}">Monto</th></tr></thead><tbody>` +
+                (ct.conceptos || []).map(c => `<tr><td style="${td}">${esc(c.concepto)}</td><td style="${tdr}">${c.monto ? money(c.monto) : 'Incluido'}</td></tr>`).join('') +
+                `<tr style="font-weight:700;background:#f5f5f5;"><td style="${td}">TOTAL</td><td style="${tdr}">${total ? money(total) : 'Por definir'}</td></tr>` +
+                pagos.map(p => `<tr><td style="${td}">&#9989; ${esc(p.concepto)}${p.fecha ? ' &mdash; ' + esc(largo(p.fecha).replace(',', '').toLowerCase()) : ''}</td><td style="${tdr}">&minus;${money(p.monto)}</td></tr>`).join('') +
+                (total ? `<tr style="font-weight:700;background:${saldo > 0 ? '#fff3e0' : '#e8f5e9'};"><td style="${td}">${saldo > 0 ? '&#9203; Saldo restante' : '&#9989; Liquidado'}</td><td style="${tdr}">${money(Math.max(saldo, 0))}</td></tr>` : '') + `</tbody></table>` +
+                `<p style="margin:8px 0 0;font-size:0.92em;color:#555;">${!total ? 'Monto por definir.' : saldo > 0 ? (pagado ? `Con el anticipo de ${money(pagado)} <strong>la fecha ya queda apartada</strong>. ` : '') + (ct.dias_liquidar ? `El saldo se liquida <strong>${ct.dias_liquidar} días antes del evento: a más tardar el ${fLiqTxt}</strong>.` : 'El saldo se liquida <strong>a más tardar el día del evento</strong>.') : '<strong>Contrato liquidado.</strong> ¡Gracias!'}</p>`;
+            const conds = (ct.condiciones || []).length ? `<ul style="margin:0 0 0 1.2em;padding:0;line-height:1.6;">${ct.condiciones.map(c => `<li>${md(c).replace(/\{(\w+)\}/g, (_, k) => esc(vars[k] ?? ''))}</li>`).join('')}</ul>` : '';
+            const put = (sel, html) => { const els = q(sel); if (!els.length) return false; els[0].innerHTML = html; els[0].style.display = ''; for (let i = 1; i < els.length; i++) els[i].style.display = 'none'; return true; };
+            // Encabezados: título uniforme; si una sección no tiene contenido aparte, el contenido va tras su encabezado
+            const head = (k, t, html) => { const hs = q(k + '-h'); hs.forEach((h, i) => { if (i) h.style.display = 'none'; else h.textContent = t; });
+                if (!put(k, html) && hs[0]) hs[0].insertAdjacentHTML('afterend', `<div data-sb="${k}">${html}</div>`); };
+            head('paquete', 'Paquete Contratado', paquete);
+            head('pagos', 'Desglose de Pagos', tabla);
+            head('cond', 'Términos y Condiciones', conds);
+            // Secciones sin lugar en el respaldo: se encadenan tras la anterior visible
+            const after = (k, html, ref) => { if (!q(k).length && ref) ref.insertAdjacentHTML('afterend', `<div data-sb="${k}">${html}</div>`); };
+            if (!q('paquete').length) { const p = q('pagos')[0]; if (p) p.insertAdjacentHTML('beforebegin', `<div data-sb="paquete">${paquete}</div>`); }
+            after('pagos', `<h3>Desglose de Pagos</h3>${tabla}`, q('paquete')[0]);
+            after('cond', `<h3>Términos y Condiciones</h3>${conds}`, q('pagos')[0]);
+            q('ocultar').forEach(el => el.style.display = 'none');
+            q('fecha').forEach(el => el.textContent = largo(ev.fecha_evento));
+        } catch (e) { console.warn('contrato: sin datos en línea, se muestra el respaldo', e); }
+    })();
+    </script>
 </body>
 </html>
